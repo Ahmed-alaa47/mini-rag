@@ -12,3 +12,6 @@ pip install -r requirments.txt
 
 copy .env.example -> .env
 set your environment variables in the '.env' file.
+
+## Run FastAPI server 
+uvicorn main:app --reload --host 0.0.0.0 --port 5000
